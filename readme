@@ -1,0 +1,30 @@
+dotfiles for 22.04.5 lts (jammy jellyfish)
+
+INCLUDED
+- zsh <https://www.zsh.org/>
+- nvim (lazy) <https://www.lazyvim.org/>
+- tmux <https://github.com/tmux/tmux>
+- starship <https://starship.rs/>
+- eza <https://github.com/eza-community/eza>
+- gh <https://cli.github.com/>
+- glow <https://github.com/charmbracelet/glow>
+- gitleaks pre-commit hook <https://github.com/gitleaks/gitleaks>
+- inf (shell banner)
+
+DEPENDENCIES
+- git, stow, curl, make, c compiler
+- neovim >= 0.11.2 <https://neovim.io/>
+- tree-sitter-cli <https://github.com/tree-sitter/tree-sitter>
+- zinit <https://github.com/zdharma-continuum/zinit>
+- tpm <https://github.com/tmux-plugins/tpm>
+- zoxide <https://github.com/ajeetdsouza/zoxide>
+- fzf <https://github.com/junegunn/fzf>
+- fd <https://github.com/sharkdp/fd>
+- ripgrep <https://github.com/BurntSushi/ripgrep>
+- bat <https://github.com/sharkdp/bat>
+- nerd font <https://www.nerdfonts.com/>
+
+INSTALL
+git clone -b x86-64-wsl https://github.com/vahrina/.dot.git ~/.dot
+cd ~/.dot && stow home
+git config --global core.hooksPath ~/.git-hooks
