@@ -37,6 +37,19 @@
     "monocle_border": "Base01"
   },
 
+  "ignore_rules": [
+    {
+      "kind": "Exe",
+      "id": "vodka.exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Exe",
+      "id": "larp.exe",
+      "matching_strategy": "Equals"
+    }
+  ],
+
   // aaaaaaall the monitors
   "display_index_preferences": {
     "0": "H1AK500000",

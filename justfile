@@ -4,7 +4,7 @@ default:
   @just --list
 
 # run everything below
-backup: komo flow ffetch
+all: komo flow ffetch nvim
 
 komo *args:
   @{{rs}} {{args}} \

@@ -3,7 +3,7 @@
   "OpenResultModifiers": "Alt",
   "ColorScheme": "Dark",
   "ShowOpenResultHotkey": true,
-  "WindowSize": 795.2,
+  "WindowSize": 636,
   "PreviewHotkey": "F1",
   "AutoCompleteHotkey": "Ctrl \u002B Tab",
   "AutoCompleteHotkey2": "",
@@ -53,10 +53,10 @@
   "TimeFormat": "hh:mm tt",
   "DateFormat": "MM\u0027/\u0027dd ddd",
   "FirstLaunch": false,
-  "SettingWindowWidth": 2728,
+  "SettingWindowWidth": 901.6,
   "SettingWindowHeight": 1128,
   "SettingWindowTop": 12,
-  "SettingWindowLeft": 12,
+  "SettingWindowLeft": 924.8000000000001,
   "SettingWindowState": 0,
   "ShowPlaceholder": false,
   "PlaceholderText": "",
@@ -65,7 +65,7 @@
   "MaxHistoryResultsToShowForHomePage": 5,
   "AutoRestartAfterChanging": true,
   "ShowUnknownSourceWarning": true,
-  "AutoUpdatePlugins": false,
+  "AutoUpdatePlugins": true,
   "CustomExplorerIndex": 0,
   "CustomExplorerList": [
     {
@@ -97,7 +97,7 @@
       "Editable": true
     }
   ],
-  "CustomBrowserIndex": 4,
+  "CustomBrowserIndex": 2,
   "CustomBrowserList": [
     {
       "Name": "Default",
@@ -154,8 +154,8 @@
   "AlwaysStartEn": false,
   "QuerySearchPrecision": "Regular",
   "AutoUpdates": true,
-  "WindowLeft": 978.4,
-  "WindowTop": 277,
+  "WindowLeft": 1058,
+  "WindowTop": 276.8,
   "PreviousScreenWidth": 0,
   "PreviousScreenHeight": 0,
   "PreviousDpiX": 0,
@@ -164,7 +164,7 @@
   "CustomWindowTop": 0,
   "KeepMaxResults": true,
   "MaxResultsToShow": 5,
-  "ActivateTimes": 1020,
+  "ActivateTimes": 5111,
   "CustomPluginHotkeys": [],
   "CustomShortcuts": [],
   "DontPromptUpdateMsg": false,
@@ -177,7 +177,7 @@
   "HideWhenDeactivated": true,
   "ShowTaskbarWhenInvoked": true,
   "ShowAtTopmost": true,
-  "SearchQueryResultsWithDelay": true,
+  "SearchQueryResultsWithDelay": false,
   "SearchDelayTime": 100,
   "SearchWindowScreen": "Primary",
   "SearchWindowAlign": "Center",
@@ -245,7 +245,7 @@
         ],
         "Priority": 0,
         "SearchDelayTime": null,
-        "Disabled": true,
+        "Disabled": false,
         "HomeDisabled": false
       },
       "b64d0a79-329a-48b0-b53f-d658318a1bf6": {
@@ -374,6 +374,18 @@
         "Version": "0.5",
         "ActionKeywords": [
           "steam"
+        ],
+        "Priority": 0,
+        "SearchDelayTime": null,
+        "Disabled": false,
+        "HomeDisabled": false
+      },
+      "240B648F33DD4105800747A2749E1B5C": {
+        "ID": "240B648F33DD4105800747A2749E1B5C",
+        "Name": "Github Quick Launcher",
+        "Version": "5.1.0",
+        "ActionKeywords": [
+          "gr"
         ],
         "Priority": 0,
         "SearchDelayTime": null,
