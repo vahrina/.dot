@@ -4,7 +4,7 @@ default:
   @just --list
 
 # run everything below
-all: komo flow ffetch nvim
+all: komo flow ffetch nvim mpv
 
 komo *args:
   @{{rs}} {{args}} \
@@ -30,4 +30,9 @@ ffetch *args:
 nvim *args:
   @{{rs}} {{args}} \
   "/mnt/c/Users/$USER/AppData/Local/nvim/" \
-  "$HOME/.dot/home/.config/nvim/"
+  "$HOME/.dot/home/AppData/Local/nvim/"
+
+mpv *args:
+  @{{rs}} {{args}} \
+  "/mnt/c/Users/$USER/AppData/Roaming/mpv/" \
+  "$HOME/.dot/home/AppData/Roaming/mpv/"
