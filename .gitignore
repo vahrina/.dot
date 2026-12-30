@@ -2,3 +2,5 @@ home/.config/tmux/plugins/
 home/.config/gh/hosts.yml
 home/.config/zsh/completions/
 home/.config/komorebi/
+home/.config/nvim/plugin
+home/Documents
