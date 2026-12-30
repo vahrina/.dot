@@ -11,3 +11,4 @@ MultipleTopMostRecord.json
 
 home/.config/gh/
 home/.config/zsh/
+**/packer_compiled.lua

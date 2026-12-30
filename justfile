@@ -26,3 +26,8 @@ ffetch *args:
   @{{rs}} {{args}} \
   "/mnt/c/Users/$USER/Documents/fastfetch/" \
   "$HOME/.dot/home/Documents/fastfetch/"
+
+nvim *args:
+  @{{rs}} {{args}} \
+  "/mnt/c/Users/$USER/AppData/Local/nvim/" \
+  "$HOME/.dot/home/.config/nvim/"
