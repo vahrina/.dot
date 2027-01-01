@@ -5,11 +5,7 @@ local map = vim.keymap.set
 map("i", "<C-c>", "<Esc>")
 map("i", "jk", "<Esc>")
 
--- telescope
-map({ "n", "v" }, "<leader>p", "<cmd>Telescope registers<cr>")
-map({ "n", "v" }, "<leader>h", "<cmd>Telescope command_history<cr>")
-
 -- diffs
 map("n", "<leader>go", function()
-  require("mini.diff").toggle_overlay(0)
-end, { desc = "git diff overlay" })
+	require("mini.diff").toggle_overlay(0)
+end)
