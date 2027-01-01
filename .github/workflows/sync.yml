@@ -1,0 +1,43 @@
+name: sync lazyvim plugins
+
+on:
+  schedule:
+    - cron: '0 0 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: [x86-64-wsl, x86-64-fedora, arm64]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ matrix.branch }}
+
+      - uses: rhysd/action-setup-vim@v1
+        with:
+          neovim: true
+          version: stable
+
+      - name: link config
+        run: |
+          mkdir -p ~/.config
+          ln -s "$GITHUB_WORKSPACE/home/.config/nvim" ~/.config/nvim
+
+      - name: sync plugins
+        run: nvim --headless "+Lazy! sync" +qa
+
+      - name: commit lockfile
+        run: |
+          lock=home/.config/nvim/lazy-lock.json
+          git diff --quiet -- "$lock" && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m 'chore: update lockfile' -- "$lock"
+          git push
