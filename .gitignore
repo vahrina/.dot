@@ -1,6 +1,12 @@
-home/.config/tmux/plugins/
 home/.config/gh/hosts.yml
+home/.config/go/
+home/.config/litecli/history
+home/.config/litecli/log
+home/.config/tmux/plugins/
+home/.config/nvim/plugin/
 home/.config/zsh/completions/
+home/.local/
+# screw windows
 home/.config/komorebi/
-home/.config/nvim/plugin
-home/Documents
+home/AppData/
+home/Documents/
